@@ -1,6 +1,6 @@
 {
  "canal_setat": true,
- "fails": 1,
+ "fails": 0,
  "heartbeat": "2026-12-01",
  "seen": [
   "34764",
@@ -132,11 +132,12 @@
   "37129",
   "37225",
   "37193",
-  "37238"
+  "37238",
+  "37245"
  ],
  "ultima_notificare": {
   "result": "trimis OK (200)",
-  "time": "2026-12-17 14:17 UTC",
-  "title": "Lot nou RT3923 – Return Trading"
+  "time": "2026-12-18 14:12 UTC",
+  "title": "Lot nou RT3924 – Return Trading"
  }
 }
